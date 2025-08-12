@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../static/bootstrap.min.css">
+</head>
+<body>
+  {% with messages = get_flashed_messages () %}
+    {%if messages%}
+      <ul id="messages" class="list-unstyle">
+        {% for message in messages%}
+          <li class="alert alert-success">{{ message }}</li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  {% endwith %}
+    <ul class="nav justify-content-end">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/lista">Ínicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/cadastra">cadastrar</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/teste">Apresentar</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/sair">Sair</a>
+        </li>
+      </ul>
+    <div class="container">
+        {% block conteudo %} {% endblock %}
+    </div>
+
+</body>
+</html>

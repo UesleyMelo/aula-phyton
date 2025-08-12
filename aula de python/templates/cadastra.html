@@ -1,0 +1,29 @@
+
+{% extends "template.html" %}
+
+{%block conteudo%}
+
+    <h2>Informações do Produto</h2>
+    <form action = "/inserir" method ="post">
+        <div class="mb-3">
+            <label class="form-label">Nome do produto</label>
+            <input type="text" name="txtNome" class="form-control" placeholder="Ex: Camisa">
+        </div> 
+        <div class="mb-3">
+            <label class="form-label"> Marca do produto</label>
+            <input type="text" name="txtMarca" class="form-control" placeholder="Ex: Nike">
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label"> Preço do produto</label>
+            <input type="text" name="txtPreco" class="form-control" placeholder="R$ 50,00">
+        </div>
+
+        <div class="mb-1">
+            <button type="submit" class="btn btn-danger">cadastrar</button>
+        </div>
+    </form>
+</body>
+</html>
+
+{% endblock %}

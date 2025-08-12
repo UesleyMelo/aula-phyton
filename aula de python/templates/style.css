@@ -1,0 +1,71 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4;
+    color: #333;
+    padding: 20px;
+}
+
+/* Cabeçalho e título principal */
+header {
+    background-color: #121212;
+    color: #fff;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 5px solid #ff5a5f;
+}
+
+header h1 {
+    font-size: 2.8em;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+/* Seção de apresentação */
+section.apresentacao {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+section.apresentacao h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+    color: #ff5a5f;
+}
+
+section.apresentacao ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+section.apresentacao li {
+    background-color: #f9f9f9;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-left: 5px solid #ff5a5f;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #121212;
+    color: #ccc;
+    margin-top: 50px;
+    font-size: 0.9em;
+}
